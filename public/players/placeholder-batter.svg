@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 320" width="140" height="320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1e3a8a"/><stop offset="100%" stop-color="#060d1f"/></linearGradient>
+    <clipPath id="c"><rect width="140" height="320" rx="16"/></clipPath>
+  </defs>
+  <rect width="140" height="320" rx="16" fill="url(#bg)"/>
+  <rect width="140" height="320" rx="16" fill="none" stroke="#3B82F6" stroke-width="1.5" opacity="0.6"/>
+  <rect y="285" width="140" height="35" fill="#1e3a8a" opacity="0.5" clip-path="url(#c)"/>
+  <rect x="108" y="220" width="2.5" height="65" fill="#FCD34D" opacity="0.55"/>
+  <rect x="114" y="220" width="2.5" height="65" fill="#FCD34D" opacity="0.55"/>
+  <rect x="120" y="220" width="2.5" height="65" fill="#FCD34D" opacity="0.55"/>
+  <line x1="106" y1="222" x2="124" y2="222" stroke="#FCD34D" stroke-width="3" stroke-linecap="round" opacity="0.65"/>
+  <path d="M55 240 Q52 255 50 272 Q48 283 47 285 L55 285 Q56 274 58 261 Q61 247 63 240Z" fill="#60A5FA"/>
+  <path d="M70 240 Q74 254 77 268 Q80 281 81 285 L73 285 Q72 274 68 260 Q65 248 63 240Z" fill="#60A5FA"/>
+  <path d="M46 138 Q42 158 41 178 Q40 198 42 218 Q44 232 55 238 L70 240 Q80 234 83 218 Q86 198 84 176 Q82 156 78 138 Q71 130 63 129 Q54 130 46 138Z" fill="#60A5FA"/>
+  <path d="M46 148 Q35 152 24 158 Q18 162 17 167 Q20 172 24 170 Q35 165 47 161 Q51 159 52 153Z" fill="#60A5FA"/>
+  <path d="M78 142 Q88 133 100 120 Q106 113 107 106 Q102 102 98 105 Q86 116 77 130 Q73 137 74 143Z" fill="#60A5FA"/>
+  <path d="M99 74 Q102 70 107 68 Q112 73 110 79 Q106 83 101 80Z" fill="#D97706"/>
+  <path d="M93 86 Q97 77 102 73 Q116 85 120 103 Q122 114 118 122 Q113 127 107 122 Q100 108 96 96 Q93 88 93 86Z" fill="#F59E0B"/>
+  <path d="M107 122 Q113 127 118 122 Q122 114 120 103 Q119 108 116 118 Q111 125 107 122Z" fill="#B45309"/>
+  <path d="M44 102 Q44 77 62 74 Q80 77 80 102 Q80 118 62 120 Q44 118 44 102Z" fill="#60A5FA"/>
+  <path d="M46 94 Q46 76 62 74 Q78 76 78 94" fill="#1D4ED8"/>
+  <path d="M46 108 Q44 111 46 114 Q54 118 62 118 Q70 118 78 114 Q80 111 78 108Z" fill="#2563EB"/>
+  <line x1="50" y1="112" x2="50" y2="122" stroke="#1E3A8A" stroke-width="2" opacity="0.8"/>
+  <line x1="56" y1="110" x2="56" y2="122" stroke="#1E3A8A" stroke-width="2" opacity="0.8"/>
+  <line x1="62" y1="109" x2="62" y2="121" stroke="#1E3A8A" stroke-width="2" opacity="0.8"/>
+  <rect y="288" width="140" height="32" fill="#1e3a8a" opacity="0.8" clip-path="url(#c)"/>
+  <text x="70" y="310" text-anchor="middle" font-family="'Arial Black',Arial,sans-serif" font-size="10" font-weight="900" fill="#93C5FD" letter-spacing="3">BATTER</text>
+</svg>

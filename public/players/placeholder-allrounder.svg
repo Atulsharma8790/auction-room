@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 320" width="140" height="320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3b0764"/><stop offset="100%" stop-color="#060010"/></linearGradient>
+    <clipPath id="c"><rect width="140" height="320" rx="16"/></clipPath>
+  </defs>
+  <rect width="140" height="320" rx="16" fill="url(#bg)"/>
+  <rect width="140" height="320" rx="16" fill="none" stroke="#A855F7" stroke-width="1.5" opacity="0.6"/>
+  <rect y="285" width="140" height="35" fill="#3b0764" opacity="0.5" clip-path="url(#c)"/>
+  <path d="M55 222 Q51 238 48 258 Q45 274 44 285 L53 285 Q54 274 57 257 Q61 239 64 222Z" fill="#C084FC"/>
+  <path d="M73 222 Q77 238 80 258 Q83 274 84 285 L75 285 Q74 274 71 257 Q67 239 64 222Z" fill="#C084FC"/>
+  <path d="M48 134 Q43 155 42 178 Q41 200 43 214 Q47 226 58 230 Q68 233 77 227 Q86 219 88 204 Q90 186 87 164 Q84 144 78 134 Q71 126 63 125 Q55 126 48 134Z" fill="#C084FC"/>
+  <path d="M48 144 Q36 140 23 134 Q16 131 14 136 Q15 142 20 144 Q33 150 46 157 Q51 160 53 153Z" fill="#C084FC"/>
+  <circle cx="9" cy="122" r="13" fill="#DC2626"/>
+  <path d="M0 119 Q9 113 18 119" fill="none" stroke="#7F1D1D" stroke-width="2"/>
+  <path d="M0 125 Q9 131 18 125" fill="none" stroke="#7F1D1D" stroke-width="2"/>
+  <path d="M78 142 Q89 133 100 118 Q107 108 106 101 Q100 98 96 102 Q85 115 76 130 Q71 139 73 145Z" fill="#C084FC"/>
+  <path d="M98 68 Q101 63 107 61 Q112 67 110 73 Q105 77 100 74Z" fill="#D97706"/>
+  <path d="M92 79 Q96 70 101 66 Q115 79 119 97 Q121 108 117 116 Q112 121 106 116 Q99 102 95 90 Q92 82 92 79Z" fill="#F59E0B"/>
+  <path d="M52 96 Q52 72 68 69 Q84 72 84 96 Q84 112 68 114 Q52 112 52 96Z" fill="#C084FC"/>
+  <path d="M54 88 Q54 71 68 69 Q82 71 82 88" fill="#7C3AED"/>
+  <rect y="288" width="140" height="32" fill="#3b0764" opacity="0.8" clip-path="url(#c)"/>
+  <text x="70" y="309" text-anchor="middle" font-family="'Arial Black',Arial,sans-serif" font-size="8.5" font-weight="900" fill="#D8B4FE" letter-spacing="2">ALL-ROUNDER</text>
+</svg>
