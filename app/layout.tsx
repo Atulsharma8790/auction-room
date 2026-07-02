@@ -13,7 +13,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en">
       <body className="min-h-screen antialiased">
-        <Suspense fallback={null}><PortfolioBar /></Suspense>{children}</body>
+        <Suspense fallback={null}><PortfolioBar /></Suspense>{children}<Suspense fallback={null}><PortfolioBar /></Suspense></body>
     </html>
   )
 }
